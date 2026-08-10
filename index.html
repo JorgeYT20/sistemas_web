@@ -83,12 +83,12 @@
   <footer class="border-t border-white/5 px-5 py-8 text-center text-sm text-slate-600"><p>© <span id="year"></span> DevSystems · Tecnología creada para avanzar.</p></footer>
 
   <div id="system-modal" class="modal fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-backdrop absolute inset-0 bg-black/80 backdrop-blur-sm" data-close-modal></div>
-    <article class="modal-panel relative max-h-[94vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-white/10 bg-[#0d131d] shadow-2xl">
+    <div class="modal-backdrop fixed inset-0 bg-[#05070b]/95 backdrop-blur-sm" data-close-modal></div>
+    <article class="modal-panel relative mx-auto max-h-[94vh] w-full max-w-[900px] overflow-y-auto rounded-2xl border border-white/10 bg-[#0d131d] shadow-2xl">
       <button class="modal-close" type="button" data-close-modal aria-label="Cerrar detalle">×</button>
       <div class="grid lg:grid-cols-[1.08fr_.92fr]">
-        <div class="relative min-h-[280px] bg-black sm:min-h-[420px] lg:min-h-full">
-          <img id="modal-image" class="absolute inset-0 h-full w-full object-cover" alt="">
+        <div class="modal-gallery relative">
+          <img id="modal-image" class="absolute inset-0 h-full w-full" alt="">
           <div class="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/90 to-transparent p-5 pt-16"><span id="image-counter" class="font-mono text-xs text-white"></span><div class="flex gap-2"><button id="prev-image" class="gallery-btn" aria-label="Imagen anterior">←</button><button id="next-image" class="gallery-btn" aria-label="Imagen siguiente">→</button></div></div>
         </div>
         <div class="p-6 sm:p-9">
