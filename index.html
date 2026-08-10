@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de sistemas, automatizaciones y soluciones digitales para negocios.">
+  <meta name="theme-color" content="#080c12">
+  <title>DevSystems — Software que impulsa negocios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','sans-serif'], mono: ['JetBrains Mono','monospace'] }, colors: { ink:'#080c12', panel:'#101722', neon:'#00e5ff' } } } }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-ink text-slate-100 antialiased">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-ink/80 backdrop-blur-xl">
+    <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="Navegación principal">
+      <a href="#inicio" class="group flex items-center gap-3" aria-label="Ir al inicio">
+        <span class="logo-mark">DS</span><span class="font-semibold tracking-tight">Dev<span class="text-neon">Systems</span></span>
+      </a>
+      <div class="hidden items-center gap-8 text-sm text-slate-400 sm:flex">
+        <a class="transition hover:text-white" href="#sistemas">Sistemas</a>
+        <a class="transition hover:text-white" href="#contacto">Contacto</a>
+      </div>
+      <a href="#sistemas" class="rounded-full border border-neon/40 px-4 py-2 font-mono text-xs text-neon transition hover:bg-neon hover:text-ink">VER PROYECTOS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="relative overflow-hidden pt-16">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="mx-auto grid min-h-[82vh] max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-[1.15fr_.85fr] lg:px-8">
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-neon/20 bg-neon/5 px-3 py-1.5 font-mono text-xs text-neon"><span class="pulse-dot"></span> DISPONIBLE PARA NUEVOS PROYECTOS</div>
+          <h1 class="max-w-4xl text-5xl font-extrabold leading-[1.03] tracking-[-.045em] text-white sm:text-7xl">Software que convierte procesos en <span class="gradient-text">resultados.</span></h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-400">Sistemas web, tiendas digitales y automatizaciones diseñadas para ahorrar tiempo, vender más y darte el control de tu negocio.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#sistemas" class="btn-primary">Explorar sistemas <span aria-hidden="true">↓</span></a>
+            <a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20cotizar%20un%20sistema" target="_blank" rel="noopener" class="btn-secondary">Cuéntame tu idea</a>
+          </div>
+          <div class="mt-12 flex flex-wrap gap-8 border-t border-white/10 pt-7 text-sm text-slate-500">
+            <span><b class="mr-2 text-2xl text-white">15</b> soluciones</span><span><b class="mr-2 text-2xl text-white">100%</b> adaptables</span><span><b class="mr-2 text-2xl text-white">24/7</b> online</span>
+          </div>
+        </div>
+        <div class="terminal-card hidden lg:block" aria-label="Vista decorativa de código">
+          <div class="flex items-center gap-2 border-b border-white/10 px-5 py-4"><i class="h-2.5 w-2.5 rounded-full bg-red-400"></i><i class="h-2.5 w-2.5 rounded-full bg-amber-400"></i><i class="h-2.5 w-2.5 rounded-full bg-emerald-400"></i><span class="ml-auto font-mono text-[10px] text-slate-600">solution.js</span></div>
+          <pre class="p-7 font-mono text-sm leading-7"><code><span class="text-fuchsia-400">const</span> negocio = {
+  problema: <span class="text-amber-300">'procesos lentos'</span>,
+  objetivo: <span class="text-amber-300">'crecer mejor'</span>
+};
+
+<span class="text-fuchsia-400">const</span> solucion = <span class="text-neon">crearSistema</span>({
+  diseño: <span class="text-emerald-300">'a medida'</span>,
+  velocidad: <span class="text-emerald-300">'alta'</span>,
+  resultados: <span class="text-emerald-300">true</span>
+});
+
+<span class="text-slate-500">// Listo para despegar_</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="sistemas" class="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+      <div class="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+        <div><p class="eyebrow">// PORTAFOLIO</p><h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-5xl">Soluciones en acción</h2><p class="mt-4 max-w-xl text-slate-400">Explora cada proyecto y descubre cómo la tecnología puede trabajar para ti.</p></div>
+        <p id="result-count" class="font-mono text-xs text-slate-500" aria-live="polite"></p>
+      </div>
+      <div id="filters" class="mt-10 flex gap-2 overflow-x-auto pb-3" aria-label="Filtrar proyectos"></div>
+      <div id="systems-grid" class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <section id="contacto" class="mx-auto max-w-7xl px-5 pb-24 lg:px-8">
+      <div class="cta-panel relative overflow-hidden rounded-3xl border border-neon/20 px-6 py-14 text-center sm:px-12">
+        <p class="eyebrow">// HABLEMOS</p><h2 class="mx-auto mt-4 max-w-2xl text-3xl font-bold tracking-tight sm:text-5xl">¿Tienes un proceso que podría funcionar mejor?</h2><p class="mx-auto mt-5 max-w-xl text-slate-400">Conversemos por WhatsApp. Te ayudo a convertir tu idea en una solución concreta.</p><a href="https://wa.me/51999999999?text=Hola%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar" target="_blank" rel="noopener" class="btn-primary mt-8 inline-flex">Iniciar conversación →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5 px-5 py-8 text-center text-sm text-slate-600"><p>© <span id="year"></span> DevSystems · Tecnología creada para avanzar.</p></footer>
+
+  <div id="system-modal" class="modal fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop absolute inset-0 bg-black/80 backdrop-blur-sm" data-close-modal></div>
+    <article class="modal-panel relative max-h-[94vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-white/10 bg-[#0d131d] shadow-2xl">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar detalle">×</button>
+      <div class="grid lg:grid-cols-[1.08fr_.92fr]">
+        <div class="relative min-h-[280px] bg-black sm:min-h-[420px] lg:min-h-full">
+          <img id="modal-image" class="absolute inset-0 h-full w-full object-cover" alt="">
+          <div class="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/90 to-transparent p-5 pt-16"><span id="image-counter" class="font-mono text-xs text-white"></span><div class="flex gap-2"><button id="prev-image" class="gallery-btn" aria-label="Imagen anterior">←</button><button id="next-image" class="gallery-btn" aria-label="Imagen siguiente">→</button></div></div>
+        </div>
+        <div class="p-6 sm:p-9">
+          <span id="modal-category" class="category-badge"></span><h2 id="modal-title" class="mt-5 text-3xl font-bold tracking-tight text-white"></h2><p id="modal-tagline" class="mt-2 text-neon"></p><p id="modal-description" class="mt-6 leading-7 text-slate-400"></p>
+          <h3 class="mt-8 font-mono text-xs font-semibold uppercase tracking-widest text-slate-500">Cómo funciona</h3><ul id="modal-features" class="mt-4 space-y-3"></ul>
+          <div id="modal-tech" class="mt-7 flex flex-wrap gap-2"></div>
+          <a id="modal-cta" class="btn-primary mt-8 flex w-full justify-center" target="_blank" rel="noopener">Consultar por WhatsApp →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <script src="js/systems.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
