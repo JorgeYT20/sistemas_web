@@ -20,7 +20,7 @@ const SYSTEMS = [
       'Indicadores de citas, ausencias y productividad médica'
     ],
     imagenes: [
-      'https://res.cloudinary.com/dds7iswlk/image/upload/v1786594606/Captura_de_pantalla_2026-08-12_211230_wexkcq.png'
+      'assets/systems/citasmedicas.png',
     ]
   },
   {
@@ -67,8 +67,7 @@ const SYSTEMS = [
       'Control de lotes, vencimientos y niveles mínimos de stock',
       'Reportes de compras, ventas, utilidades y caja'
     ],
-    imagenes: ['https://res.cloudinary.com/dds7iswlk/image/upload/v1786514152/209848bf-b85a-49a5-8a7c-fbe1533d7428.png'
-    ]
+    imagenes: ['assets/systems/botica.png']
   },
   {
     id: 'sistema-clinica',
